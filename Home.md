@@ -8,4 +8,6 @@ git remote show origin
 
 git remote set-url origin git@github.gapinc.com:riquint/rtsApp.git
 
+git remote rm origi
+
 
