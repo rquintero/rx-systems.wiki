@@ -5,6 +5,7 @@ docker run --rm -it --hostname my-rabbit -p 15672:15672 -p 5672:5672 rabbitmq:3-
 # Git - GitHub
 
 git remote show origin
+
 git remote set-url origin git@github.gapinc.com:riquint/rtsApp.git
 
 
