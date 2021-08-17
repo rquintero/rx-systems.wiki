@@ -12,4 +12,6 @@ git remote rm origin
 
 git log --pretty=oneline
 
+git log -p -2
+
 
