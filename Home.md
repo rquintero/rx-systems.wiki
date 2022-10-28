@@ -1,6 +1,12 @@
 # Kafka
+
 kafka-topics.sh --bootstrap-server=localhost:9092 --list
+
 kafka-topics.sh --bootstrap-server=localhost:9092 --describe --topic rpp-movement-wall-topic
+
+kafka-console-producer.sh --bootstrap-server=localhost:9092 --topic rpp-movement-wall-topic
+
+kafka-console-consumer.sh --from-beginning --bootstrap-server=localhost:9092 --topic rpp-movement-wall-topic
 
 
 
