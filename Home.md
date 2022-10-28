@@ -1,4 +1,6 @@
 # Kafka
+kafka-topics.sh --bootstrap-server=localhost:9092 --list
+kafka-topics.sh --bootstrap-server=localhost:9092 --describe --topic rpp-movement-wall-topic
 
 
 
